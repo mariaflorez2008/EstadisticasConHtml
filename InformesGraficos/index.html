@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reporte Académico con Gráfico</title>
+
+<!-- Librería Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- Conexión con CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📊 Reporte Académico con Análisis Gráfico</h1>
+
+<div class="card">
+    <h2>Agregar Estudiante</h2>
+
+    <input type="text" id="nombre" placeholder="Nombre">
+    <input type="number" id="nota" placeholder="Nota (0-5)" step="0.1" min="0" max="5">
+
+    <button onclick="agregarEstudiante()">Agregar</button>
+
+    <table id="tabla">
+        <thead>
+            <tr>
+                <th>Estudiante</th>
+                <th>Nota</th>
+                <th>Estado</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</div>
+
+<div class="card">
+    <h2>📈 Gráfico de Aprobación</h2>
+    <canvas id="grafico"></canvas>
+</div>
+
+</div>
+
+<!-- Conexión con JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
